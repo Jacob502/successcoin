@@ -1,0 +1,466 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: linear-gradient(to right, purple, #100cd5);
+    background-size: 100% 100%;
+    
+    height: 100vh;
+}
+
+.bodys{
+display: ;
+background-size: cover;
+background-colo: #833AB4;
+background-color:  rgba(66, 4, 19, 0.1); /* Transparent background */
+    backdrop-filter: blur(9px); /* Blur effect */
+}
+
+
+.nav {
+
+   display: flex;
+   align-items: center;
+   justify-content:space-between;
+   max-width: 1200Px;
+   margin: 0 auto;
+   padding: 0 3px;
+
+}
+
+.Success-Coin{
+  color: rgb(255, 140, 0);
+  background-size: 100% 100%;
+}
+.hero {
+  text-align: center;
+  padding-top: 50px;
+ color:LINEAR-gradient(to RIGHT, #f1c40f, rgb(255, 123, 0));
+  background-size: 100% 100%;
+transition: opacity 1.05s;
+}
+  
+
+.hero h1 {
+  font-size: 48px;
+  color: rgb(255, 123, 0);
+  background-size: 100% 100%;}
+
+
+.hero p {
+  font-size: 18px;
+  color: #ffffffe6;
+  margin-bottom: 20px;
+}
+
+.buy-now {
+  background-color: #f1c40f;
+  background-image:LINEAR-gradient(to RIGHT, #f1c40f, rgb(255, 123, 0));
+  background-size: 100% 100%;
+  color: black;
+  border: none;
+  padding: 10px 20px;
+  font-size: 18px;
+  cursor: pointer;
+  border-radius: 5px;
+
+}
+
+.button{
+align-items: center;
+text-align: center;
+margin-right: 30px;
+
+}
+
+.start-trading {
+  background-color:#f1c40f;
+  background-image:LINEAR-gradient(to RIGHT, #f1c40f, rgb(255, 123, 0));
+  background-size: 100% 100%;
+  color: #fff;
+ border: none;
+  padding: 10px 20px;
+  margin-rigt: 20px;
+  font-size: 18px;
+  cursor: pointer;
+  border-radius: 50px;
+  transition:opacity :1.5s;
+}
+
+.start-trading:hover{
+    opacity:0.20;}
+.learn-more {
+  background-color:#f1c40f;
+  background-image:LINEAR-gradient(to RIGHT, #f1c40f, rgb(255, 123, 0));
+  background-size: 100% 100%;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  margin-left: 10px;
+  font-size: 18px;
+  cursor: pointer;
+  border-radius: 5px;
+  border-radius: 50px;
+  transition:opacity :1.5s;
+
+
+}
+
+  .market-cap{
+    background-color: rgba(255, 255, 255, 0.1); /* Transparent background */
+    backdrop-filter: blur(2px); /* Blur effect */
+    padding: 40px;
+    border-radius: 10px;
+box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    height: 150px;
+    width: 200px;
+    border-color: transparent;
+    margin-right: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    
+}
+    
+  
+
+  .volume{
+    
+    background-color: rgba(255, 255, 255, 0.1); /* Transparent background */
+    backdrop-filter: blur(2px); /* Blur effect */
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    border-color: transparent;
+    height: 150px;
+    width: 200px;
+    margin-right: 20px;
+     margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+
+  
+ .holders{
+     background-color: rgba(255, 255, 255, 0.1); /* Transparent background */
+    backdrop-filter: blur(2px); /* Blur effect */
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    border-color: transparent;
+    height: 150px;
+    width: 200px;
+    margin-right: 20px;
+     margin-top: 20px;
+    margin-bottom: 20px;
+
+ }
+  .price{
+     background-color: rgba(255, 255, 255, 0.1); /* Transparent background */
+    backdrop-filter: blur(2px); /* Blur effect */
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    border-color: transparent;
+    height: 150px;
+    width: 200px;
+    margin-right: 20px;
+   margin-top: 20px;
+    margin-bottom: 20px;
+  }
+
+    .laptop-image{
+    margin-top: 30px ;
+    margin-bottom: 30px;
+    height: 300x;
+    text-align: center;
+    
+
+  }
+
+  .REST{
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    justify-items: center;
+  
+}
+
+.REST .feature{
+align-items: center;
+    text-align: center;
+    justify-content: center;
+    justify-items: center;
+
+}
+  
+  .features{
+ background-color: rgba(255, 255, 255, 0.1); /* Transparent background */
+    backdrop-filter: blur(2px); /* Blur effect */
+    color: #ffffff91;
+justify-items: center;
+justify-content: flex;
+display: flex;
+align-items: center;
+text-align: center;
+width: 1000px;
+border-radius: 10px;
+    box-shadow: 0 0 10px rgba(25, 21, 21, 0.2);
+  
+
+
+
+
+  }
+
+  .feature{
+ background-color: rgba(255, 255, 255, 0.1); /* Transparent background */
+    backdrop-filter: blur(2px); /* Blur effect */
+  width: 1000px;
+  height: 100px;
+  display: flex;
+  padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+    border-color: transparent;
+color: #ffffffaa;
+  align-items: center;
+  padding-left: 100px;
+margin-top: 30px;
+margin-left: 50px;
+
+  }
+
+  @media screen and (max-width:600px){
+    .feature{
+display: contents;
+width: 800px;
+backdrop-filter: blur(2px); /* Blur effect */
+    backdrop-filter: blur(2px); /* Blur effect */
+      margin: 2px;
+      margin-top: 70px;
+      margin-left: 50px;
+   
+padding: 40px;
+padding-left: 30px;
+      width: 100px; 
+      align-items: center;
+      text-align: center;
+    }
+    .button{
+align-items: center;
+margin-left: 18px;
+
+    }
+    
+
+    .transparent{
+
+  padding-right: 20px;
+  color: #ffffffbd;
+  margin-top: 50px;
+ background-color: rgba(255, 255, 255, 0.1); /* Transparent background */
+backdrop-filter: blur(2px); /* Blur effect */
+
+border-radius: 10px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+    border-color: transparent;
+    padding-bottom: 20px;
+    padding-left: 30px;
+    padding-top:20px ;
+    margin-right: 20px;
+    margin-left:px ;
+    text-align: center;
+    align-items: center;
+    align-content: center;
+    justify-items: center;
+    justify-content: center;
+
+}
+.REST{
+
+  align-items: center;
+  text-align: center;
+  margin-left: 20px;
+}
+
+
+
+.close{
+align-items: center;
+padding-left: 50px;
+margin-left: 10px;
+margin-right: 40px;
+
+}
+
+.why{
+margin-right: 40px;
+
+padding-top: 50px;
+}
+
+    .REST{
+
+align-items: center;
+    text-align: center;
+    justify-content: center;
+    justify-items: center;
+    margin-lef: 20px;
+
+    }
+    
+  }
+
+  .why{
+
+    color: #f1c40f95;
+    padding-left: 30px;
+    margin-top: 60px;
+    align-items: end;
+  }
+
+  .write{
+
+    color: #ffffff2c;
+  }
+
+  .container{
+display: flex;
+    align-items: center;
+    text-align: center;
+    width: 1000px;
+    justify-content: center;
+
+
+  }
+
+  .a{
+color: rgb(255, 123, 0);
+font-size: 33px;
+  }
+.b{
+color: #fff;
+}
+
+.m{
+color:green;
+
+}
+
+.link{
+background-color: rgba(12, 3, 12, 0.1); /* Transparent background */
+    backdrop-filter: blur(2px); /* Blur effect */
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: #fff;
+    height: 150px;
+    width: 200px;
+    border-color: transparent;
+    margin-right: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+
+}
+
+.transparent{
+
+  padding-right: 20px;
+  color: #ffffffbd;
+
+}
+
+.transparent:hover{
+opacity: 0.2px;
+
+}
+
+.text{
+
+  padding-right: 20px;
+}
+
+.close{
+
+color: #f1c40f95;
+    padding-left: 30px;
+    margin-top: 60px;
+    font-size: 20px;
+    align-items: center;
+    text-align: center;
+
+}
+
+.instagram{
+size: 40px;
+size-adjust: 20px;
+width: 20px;
+height: 20px;
+
+}
+
+.fa-instagram{
+font-size: 33px;
+color: purple;
+background-color: #e44074;
+background-image: linear-gradient(45deg, #405DE6, #5851DB, #833AB4, #C13584, #E1306C, #FD1D1D, #F56040, #F77737, #FCAF45, #FFDC80);
+border-radius: 12px;
+
+}
+
+.fa-facebook{
+font-size: 33px;
+border-radius: 12px;
+color: #100cd5;
+
+
+
+
+}
+
+.fa-discord{
+font-size: 33px;
+border-radius: 12px;
+color: #405DE6;
+}
+
+.features{
+font-size: 33px;
+border-radius: 12px;
+
+
+}
+
+.fa-github{
+  font-size: 33px;
+border-radius: 12px;
+color:white;
+background-color:black;
+
+
+
+}
+
+.fa-x-twitter{
+font-size: 33px;
+border-radius: 12px;
+color: black;
+
+}
+
+.social-links{
+
+text-align: center;
+
+padding-bottom: 20px;
+}
+
+.fa-x-twitter:hover{
+    opacity:0.20;}
+
+  .fa-github:hover{
+    opacity:0.20;}  
+
+
+    .fa-discord:hover{ opacity:0.20;}
+    .fa-instagram:hover{opacity:0.20;}
+    .fa-facebook:hover{opacity:0.20;}
